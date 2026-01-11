@@ -1,0 +1,4 @@
+# file: /Users/gaganpaulv/Desktop/referee-tool/knowledge_base.py
+# hypothesis_version: 6.141.1
+
+['AI/ML applications', 'AWS S3', 'Azure Blob Storage', 'Content distribution', 'Free and open source', 'Fresh (< 1 week)', 'Good performance', 'Google Cloud Storage', 'IoT data collection', 'MongoDB', 'No licensing costs', 'PostgreSQL', 'Prototyping and MVPs', 'Rapid prototyping', 'React', 'Recent (< 1 month)', 'Stale (> 3 months)', 'Unknown', 'Virtually unlimited', 'Vue.js', 'category', 'cons', 'ease_of_use', 'ecosystem_size', 'large', 'last_updated', 'medium', 'name', 'pricing_model', 'pros', 'r', 'scalability', 'tech_options.json', 'typical_use_cases', 'w']

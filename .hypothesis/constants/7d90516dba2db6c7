@@ -1,0 +1,4 @@
+# file: /Users/gaganpaulv/Desktop/referee-tool/conftest.py
+# hypothesis_version: 6.141.1
+
+[0.7, 0.8, 'AWS S3', 'Azure Blob Storage', 'Complex pricing', 'Content distribution', 'Data backup', 'Google Cloud Storage', 'Higher complexity', 'Large ecosystem', 'Larger ecosystem', 'Mature service', 'Steep learning curve', 'Virtually unlimited', 'Web applications', 'cost', 'ease_of_use', 'large', 'performance', 'scalability']

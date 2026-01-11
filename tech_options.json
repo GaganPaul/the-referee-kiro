@@ -1,0 +1,198 @@
+{
+  "AWS S3": {
+    "name": "AWS S3",
+    "category": "cloud_storage",
+    "pricing_model": "Pay-per-use with multiple storage classes (Standard, IA, Glacier)",
+    "scalability": "Virtually unlimited",
+    "ease_of_use": 3,
+    "ecosystem_size": "large",
+    "pros": [
+      "Most mature service with extensive documentation",
+      "Largest ecosystem of third-party integrations",
+      "Multiple storage classes for cost optimization",
+      "Strong CDN integration with CloudFront",
+      "Comprehensive security features"
+    ],
+    "cons": [
+      "Steeper learning curve for beginners",
+      "Can become expensive without proper optimization",
+      "Complex pricing structure with many variables",
+      "Overwhelming number of configuration options"
+    ],
+    "typical_use_cases": [
+      "Web applications with high traffic",
+      "Data backup and archival",
+      "Content distribution",
+      "Data lakes and analytics"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456687"
+  },
+  "Google Cloud Storage": {
+    "name": "Google Cloud Storage",
+    "category": "cloud_storage",
+    "pricing_model": "Pay-per-use with lifecycle management",
+    "scalability": "Virtually unlimited",
+    "ease_of_use": 4,
+    "ecosystem_size": "medium",
+    "pros": [
+      "Cleanest, most intuitive interface",
+      "Excellent developer experience and documentation",
+      "Strong integration with Google's AI/ML services",
+      "Competitive pricing, especially for frequent access",
+      "Always-free tier (5GB permanent)"
+    ],
+    "cons": [
+      "Smaller ecosystem compared to AWS",
+      "Less third-party tooling available",
+      "Fewer storage class options",
+      "Limited enterprise features compared to competitors"
+    ],
+    "typical_use_cases": [
+      "Startups and small businesses",
+      "AI/ML applications",
+      "Simple web applications",
+      "Development and testing"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456693"
+  },
+  "Azure Blob Storage": {
+    "name": "Azure Blob Storage",
+    "category": "cloud_storage",
+    "pricing_model": "Pay-per-use with hot/cool/archive tiers",
+    "scalability": "Virtually unlimited",
+    "ease_of_use": 3,
+    "ecosystem_size": "medium",
+    "pros": [
+      "Excellent integration with Microsoft ecosystem",
+      "Strong enterprise security and compliance features",
+      "Good pricing for infrequent access scenarios",
+      "Seamless integration with Office 365",
+      "Good performance for Windows-based applications"
+    ],
+    "cons": [
+      "More complex for non-Microsoft stacks",
+      "Interface can be overwhelming for beginners",
+      "Smaller community and fewer tutorials",
+      "Less competitive pricing for frequent access"
+    ],
+    "typical_use_cases": [
+      "Enterprise applications",
+      "Microsoft-stack applications",
+      "Compliance-heavy industries",
+      "Hybrid cloud scenarios"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456695"
+  },
+  "PostgreSQL": {
+    "name": "PostgreSQL",
+    "category": "database",
+    "pricing_model": "Open source, hosting costs vary by provider",
+    "scalability": "Excellent with proper configuration",
+    "ease_of_use": 3,
+    "ecosystem_size": "large",
+    "pros": [
+      "Powerful SQL features and extensibility",
+      "Strong ACID compliance and data integrity",
+      "Excellent performance for complex queries",
+      "Large community and extensive documentation",
+      "No licensing costs"
+    ],
+    "cons": [
+      "Requires more configuration and tuning",
+      "Steeper learning curve for beginners",
+      "Can be resource-intensive",
+      "Backup and recovery requires planning"
+    ],
+    "typical_use_cases": [
+      "Complex web applications",
+      "Data analytics and reporting",
+      "Financial applications",
+      "Applications requiring complex queries"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456696"
+  },
+  "MongoDB": {
+    "name": "MongoDB",
+    "category": "database",
+    "pricing_model": "Open source with commercial licensing options",
+    "scalability": "Excellent horizontal scaling",
+    "ease_of_use": 4,
+    "ecosystem_size": "large",
+    "pros": [
+      "Flexible document-based data model",
+      "Easy to scale horizontally",
+      "Great for rapid development and prototyping",
+      "Strong community and ecosystem",
+      "Good performance for read-heavy workloads"
+    ],
+    "cons": [
+      "Less mature for complex transactions",
+      "Can consume more storage space",
+      "Learning curve for SQL developers",
+      "Potential for inconsistent data without careful design"
+    ],
+    "typical_use_cases": [
+      "Content management systems",
+      "Real-time applications",
+      "IoT data collection",
+      "Rapid prototyping"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456697"
+  },
+  "React": {
+    "name": "React",
+    "category": "framework",
+    "pricing_model": "Free and open source",
+    "scalability": "Excellent for large applications",
+    "ease_of_use": 3,
+    "ecosystem_size": "large",
+    "pros": [
+      "Large ecosystem and community support",
+      "Component-based architecture",
+      "Strong performance with virtual DOM",
+      "Backed by Meta (Facebook)",
+      "Excellent developer tools"
+    ],
+    "cons": [
+      "Steep learning curve for beginners",
+      "Rapid ecosystem changes",
+      "Requires additional libraries for full functionality",
+      "JSX syntax can be confusing initially"
+    ],
+    "typical_use_cases": [
+      "Single-page applications",
+      "Complex user interfaces",
+      "Large-scale web applications",
+      "Mobile apps with React Native"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456698"
+  },
+  "Vue.js": {
+    "name": "Vue.js",
+    "category": "framework",
+    "pricing_model": "Free and open source",
+    "scalability": "Good for medium to large applications",
+    "ease_of_use": 4,
+    "ecosystem_size": "medium",
+    "pros": [
+      "Gentle learning curve",
+      "Excellent documentation",
+      "Progressive adoption possible",
+      "Good performance",
+      "Clean and intuitive syntax"
+    ],
+    "cons": [
+      "Smaller ecosystem compared to React",
+      "Less job market demand",
+      "Fewer large-scale enterprise adoptions",
+      "Some advanced features require additional setup"
+    ],
+    "typical_use_cases": [
+      "Small to medium web applications",
+      "Prototyping and MVPs",
+      "Teams new to modern frameworks",
+      "Progressive enhancement of existing apps"
+    ],
+    "last_updated": "2026-01-11T22:21:36.456699"
+  }
+}

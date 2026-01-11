@@ -1,0 +1,4 @@
+# file: /Users/gaganpaulv/Desktop/referee-tool/models.py
+# hypothesis_version: 6.141.1
+
+[0.0, 1.0, 'api', 'beginner', 'cloud_storage', 'cost', 'database', 'ease_of_use', 'expert', 'framework', 'high', 'hosting', 'intermediate', 'large', 'low', 'medium', 'monitoring', 'name cannot be empty', 'performance', 'scalability', 'small']
